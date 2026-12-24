@@ -94,3 +94,5 @@ The final design swaps in a waterproof IP68 ultrasonic sensor with a longer rang
 ## Team
 
 Built by a four-person team for Design Thinking & Communication at Northwestern University, Spring 2026. I did the core electronics design and code.
+
+README and code cleanup done with help from Claude.
